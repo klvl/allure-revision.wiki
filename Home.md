@@ -1,7 +1,9 @@
 Welcome to the allure-revision wiki!
 
-Here you can find more information about the usages of allure-revision.
+See related pages:
 
 * [Arguments](https://github.com/klvl/allure-revision/wiki/Arguments)
+* [Configurations](https://github.com/klvl/allure-revision/wiki/Configuration)
+* [Colors](https://github.com/klvl/allure-revision/wiki/Colors)
 
 
