@@ -5,8 +5,8 @@ There are different configuration options for allure-revision. It is possible to
 
 There are different options to specify config:
 * Run a script in directory where a config.json file exists
-* Create a config.json file somewhere and run a script with [--config](https://github.com/klvl/allure-revision/wiki/Arguments#--config--path-to-config) argument, passing path to a file
-* If a file is not present in working directory and [--config](https://github.com/klvl/allure-revision/wiki/Arguments#--config--path-to-config) argument is not specified, a [default config](https://github.com/klvl/allure-revision/blob/master/main/default_config.py) will be used
+* Create a config.json file somewhere and run a script with [--config](https://github.com/klvl/allure-revision/wiki/Arguments#--config) argument, passing path to a file
+* If a file is not present in working directory and [--config](https://github.com/klvl/allure-revision/wiki/Arguments#--config) argument is not specified, a [default config](https://github.com/klvl/allure-revision/blob/master/main/default_config.py) will be used
 
 
 # id
@@ -17,7 +17,7 @@ To extract spreadsheet ID:
 * Open your spreadsheet, for example [https://docs.google.com/spreadsheets/d/1GOOG39g3lESP0rEADS5EeetIDtoE9XtRactAndUseE8/](https://docs.google.com/spreadsheets/d/1GOOG39g3lESP0rEADS5EeetIDtoE9XtRactAndUseE8/)
 * Find your spreadsheet ID in URL, which is `1GOOG39g3lESP0rEADS5EeetIDtoE9XtRactAndUseE8` in example
 
-If `id` parameter is not specified, the script will look for the [--id](https://github.com/klvl/allure-revision/wiki/Arguments#--id--spreadsheet-id) CLI argument. If the `id` is specified in config.json and is passed to a script as CLI argument, the value from CLI argument will be used.
+If `id` parameter is not specified, the script will look for the [--id](https://github.com/klvl/allure-revision/wiki/Arguments#--id) CLI argument. If the `id` is specified in config.json and is passed to a script as CLI argument, the value from CLI argument will be used.
 
 ```json
 {
@@ -30,7 +30,7 @@ If `id` parameter is not specified, the script will look for the [--id](https://
 
 *This field is optional*
 
-The `token` parameter is a refresh token. If `token` parameter is not specified the script will look for [--token](https://github.com/klvl/allure-revision/wiki/Arguments#--token--refresh-token) section. If `token` is specified in a config.json and is passed as a CLI argument, the value from argument will be used. See how to generate token in [Setup](https://github.com/klvl/allure-revision#setup) section of README.
+The `token` parameter is a refresh token. If `token` parameter is not specified the script will look for [--token](https://github.com/klvl/allure-revision/wiki/Arguments#--token) section. If `token` is specified in a config.json and is passed as a CLI argument, the value from argument will be used. See how to generate token in [Setup](https://github.com/klvl/allure-revision#setup) section of README.
 
 ```json
 {
@@ -155,7 +155,7 @@ The `columns.column.size` specifies a column size in a spreadsheet, in pixels.
 
 *This field is optional*
 
-The `columns.column.reportValue` specifies the information which we want to get from allure report and display in a spreadsheet. If this value is not specified, the column will be a blank or with a [dropdown](#columnscolumndropdown-optional) value if specified. The column cannot contain both options together (`columns.column.reportValue` and `columns.column.dropdown`).
+The `columns.column.reportValue` specifies the information which we want to get from allure report and display in a spreadsheet. If this value is not specified, the column will be a blank or with a [dropdown](#columnscolumndropdown) value if specified. The column cannot contain both options together (`columns.column.reportValue` and `columns.column.dropdown`).
 
 Supported values:
 * "fullName" — full test name, e.g. `com.package.TestClass.myTestMethodName`
@@ -199,7 +199,7 @@ Supported values: "LEFT", "CENTER", "RIGHT", "JUSTIFYLEFT"
 
 *This field is optional*
 
-The `columns.column.dropdown` specifies array of dropdown values for all rows for a given column. The values are a free string input. If this value is not specified, the column will be a blank or with a [reportValue](#columnscolumnreportvalue-optional) value if specified. The column cannot contain both options together (`columns.column.reportValue` and `columns.column.dropdown`). 
+The `columns.column.dropdown` specifies array of dropdown values for all rows for a given column. The values are a free string input. If this value is not specified, the column will be a blank or with a [reportValue](#columnscolumnreportvalue) value if specified. The column cannot contain both options together (`columns.column.reportValue` and `columns.column.dropdown`). 
 
 ```json
 {
@@ -218,7 +218,7 @@ The `columns.column.dropdown` specifies array of dropdown values for all rows fo
 
 The `columns.column.conditionalFormatting` specifies array of conditional formatting rules. The `columns.column.conditionalFormatting.ifValue` specifies the text which triggers a conditional formatting. The `columns.column.conditionalFormatting.color` specifies a background color if the value from `ifValue` parameter is present in cell. According to example above, if in a given column, in any row, a cell value is "failed", then full row will have a red background color. 
 
-The conditional formatting rules are unlimited. The `ifValue` is a free string value. See available colors in a Colors page.
+The conditional formatting rules are unlimited. The `ifValue` is a free string value. See available colors in a [Colors](https://github.com/klvl/allure-revision/wiki/Colors) page.
 
 ```json
 {
