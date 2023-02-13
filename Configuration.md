@@ -9,7 +9,9 @@ There are different options to specify config:
 * If a file is not present in working directory and [--config](https://github.com/klvl/allure-revision/wiki/Arguments#--config--path-to-config) argument is not specified, a [default config](https://github.com/klvl/allure-revision/blob/master/main/default_config.py) will be used
 
 
-# id [optional]
+# id
+
+*This field is optional*
 
 To extract spreadsheet ID:
 * Open your spreadsheet, for example [https://docs.google.com/spreadsheets/d/1GOOG39g3lESP0rEADS5EeetIDtoE9XtRactAndUseE8/](https://docs.google.com/spreadsheets/d/1GOOG39g3lESP0rEADS5EeetIDtoE9XtRactAndUseE8/)
@@ -24,7 +26,9 @@ If `id` parameter is not specified, the script will look for the [--id](https://
 ```
 
 
-# token [optional]
+# token
+
+*This field is optional*
 
 The `token` parameter is a refresh token. If `token` parameter is not specified the script will look for [--token](https://github.com/klvl/allure-revision/wiki/Arguments#--token--refresh-token) section. If `token` is specified in a config.json and is passed as a CLI argument, the value from argument will be used. See how to generate token in [Setup](https://github.com/klvl/allure-revision#setup) section of README.
 
@@ -35,7 +39,9 @@ The `token` parameter is a refresh token. If `token` parameter is not specified 
 ```
 
 
-# statuses [mandatory]
+# statuses
+
+*This field is mandatory*
 
 The `statuses` array specifies which tests statuses it will get from allure report and upload to a spreadsheet. For example, if only "failed" status is specified, it will get only tests with "failed" status from allure report and upload to a spreadsheet. The `statuses` array cannot be empty.
 
@@ -48,7 +54,9 @@ Supported values: "failed", "passed", "skipped", "broken", "unknown"
 ```
 
 
-# newSheetIndex [optional]
+# newSheetIndex
+
+*This field is optional*
 
 The `newSheetIndex` specifies where to put sheet in a document. If this value is not specified, the new sheet is created in the end of all sheets in a document.
 
@@ -59,7 +67,9 @@ The `newSheetIndex` specifies where to put sheet in a document. If this value is
 ```
 
 
-# headerFormatting [optional]
+# headerFormatting
+
+*This field is optional*
 
 The `headerFormatting` specifies the first row (header) formatting. The `headerFormatting.backgroundColor` specifies a background color for header row. The `headerFormatting.foregroundColor` specifies the font color for header row. The `headerFormatting.fontSize` specifies the font size for a header row. See available `backgroundColor` and `foregroundColor` values in a Colors page.
 
@@ -74,7 +84,9 @@ The `headerFormatting` specifies the first row (header) formatting. The `headerF
 ```
 
 
-# columns [mandatory]
+# columns
+
+*This field is mandatory*
 
 The `columns` is array of column json objects. It specifies the columns and its properties which will be displayed in allure report. The columns sequence in a spreadsheet should be defined in columns array from top to bottom. For example, if you want to specify the 'REVISION' in the 2nd column of a spreadsheet, you should put its json object configuration on the 2nd place of columns array. Read about column properties in the following sections. 
 
@@ -105,7 +117,9 @@ The `columns` is array of column json objects. It specifies the columns and its 
 }
 ```
 
-# columns.column.name [mandatory]
+# columns.column.name
+
+*This field is mandatory*
 
 The `columns.column.name` is a column name which will be displayed in a spreadsheet.
 
@@ -120,7 +134,9 @@ The `columns.column.name` is a column name which will be displayed in a spreadsh
 ```
 
 
-# columns.column.size [optional]
+# columns.column.size
+
+*This field is optional*
 
 The `columns.column.size` specifies a column size in a spreadsheet, in pixels.
 
@@ -135,7 +151,9 @@ The `columns.column.size` specifies a column size in a spreadsheet, in pixels.
 ```
 
 
-# columns.column.reportValue [optional]
+# columns.column.reportValue
+
+*This field is optional*
 
 The `columns.column.reportValue` specifies the information which we want to get from allure report and display in a spreadsheet. If this value is not specified, the column will be a blank or with a [dropdown](#columnscolumndropdown-optional) value if specified. The column cannot contain both options together (`columns.column.reportValue` and `columns.column.dropdown`).
 
@@ -158,7 +176,9 @@ Supported values:
 ```
 
 
-# columns.column.horizontalAlignment [optional]
+# columns.column.horizontalAlignment
+
+*This field is optional*
 
 The `columns.column.horizontalAlignment` specifies a horizontal alignment for all rows for a column.
 
@@ -175,7 +195,9 @@ Supported values: "LEFT", "CENTER", "RIGHT", "JUSTIFYLEFT"
 ```
 
 
-# columns.column.dropdown [optional]
+# columns.column.dropdown
+
+*This field is optional*
 
 The `columns.column.dropdown` specifies array of dropdown values for all rows for a given column. The values are a free string input. If this value is not specified, the column will be a blank or with a [reportValue](#columnscolumnreportvalue-optional) value if specified. The column cannot contain both options together (`columns.column.reportValue` and `columns.column.dropdown`). 
 
@@ -190,7 +212,9 @@ The `columns.column.dropdown` specifies array of dropdown values for all rows fo
 ```
 
 
-# columns.column.conditionalFormatting [optional]
+# columns.column.conditionalFormatting
+
+*This field is optional*
 
 The `columns.column.conditionalFormatting` specifies array of conditional formatting rules. The `columns.column.conditionalFormatting.ifValue` specifies the text which triggers a conditional formatting. The `columns.column.conditionalFormatting.color` specifies a background color if the value from `ifValue` parameter is present in cell. According to example above, if in a given column, in any row, a cell value is "failed", then full row will have a red background color. 
 
