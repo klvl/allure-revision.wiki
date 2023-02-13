@@ -39,7 +39,7 @@ python3 main/make.py --sheet build-7
 
 # --config | Path to config
 
-See Config reference page to know more about a config. If the `--config` argument is not specified, the script will search for it in current working directory. If the config.json is not found in current working directory, the script  will use a [default config](https://github.com/klvl/allure-revision/blob/master/main/default_config.py).
+See a [Configurations](https://github.com/klvl/allure-revision/wiki/Configuration) page to know more about a config. If the `--config` argument is not specified, the script will search for it in current working directory. If the config.json is not found in current working directory, the script  will use a [default config](https://github.com/klvl/allure-revision/blob/master/main/default_config.py).
 
 ```shell
 python3 main/make.py --config path/to/config.json
