@@ -285,26 +285,26 @@ This section describes sub-fields for `headerFormatting` and `column.formatting`
 ```
 
 
-`backgroundColor` 
+**backgroundColor** 
 
 For `headerFormatting` it specifies a background color for a header row. For `column.formatting` it specifies a background color for all rows, for a given column, except header row. See [Colors](https://github.com/klvl/allure-revision/wiki/Colors) page to see available values of `textFormat.foregroundColor`.
 
 
-`horizontalAlignment`
+**horizontalAlignment**
 
 For `headerFormatting` it specifies the horizontal alignment for a header row. For `column.formatting` it specifies a horizontal alignment for all rows, for a given column, except header row.
 
 
-`textFormat.foregroundColor`
+**textFormat.foregroundColor**
 
 For `headerFormatting` it specifies a font color for a header row. For `column.formatting` it specifies a font color for all rows, for a given column, except header row. See [Colors](https://github.com/klvl/allure-revision/wiki/Colors) page to see available values of `textFormat.foregroundColor`.
 
 
-`textFormat.fontSize`
+**textFormat.fontSize**
 
 For `headerFormatting` it specifies the font size for a header row. For `column.formatting` it specifies a font size for all rows, for a given column, except header row.
 
 
-`textFormat.bold`
+**textFormat.bold**
 
 For `headerFormatting` it specifies a bold font if value is `true`, for a header row. For `column.formatting` it specifies a bold font if value is `true` for all rows, for a given column, except header row.
