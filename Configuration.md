@@ -71,17 +71,24 @@ The `newSheetIndex` specifies where to put sheet in a document. If this value is
 
 *This field is optional*
 
-The `headerFormatting` specifies the first row (header) formatting. The `headerFormatting.backgroundColor` specifies a background color for header row. The `headerFormatting.foregroundColor` specifies the font color for header row. The `headerFormatting.fontSize` specifies the font size for a header row. See available `backgroundColor` and `foregroundColor` values in a Colors page.
+The `headerFormatting` specifies the first row (header) formatting. Read about sub-fields in a separate [Formatting](#formatting) section.
 
 ```json
 {
   "headerFormatting": {
     "backgroundColor": "blue",
-    "foregroundColor": "white",
-    "fontSize": 11
+    "horizontalAlignment": "CENTER",
+    "textFormat": {
+      "foregroundColor": "white",
+      "fontSize": 11,
+      "bold": true
+    }
   }
 }
 ```
+
+
+The `headerFormatting.backgroundColor` specifies a background color for header row. The `headerFormatting.foregroundColor` specifies the font color for header row. The `headerFormatting.fontSize` specifies the font size for a header row. See available `backgroundColor` and `foregroundColor` values in a Colors page.
 
 
 # columns
@@ -234,3 +241,70 @@ The conditional formatting rules are unlimited. The `ifValue` is a free string v
   ]
 }
 ```
+
+
+# columns.column.formatting
+
+```json
+{
+  "columns": [
+    {
+      "formatting": {
+        "backgroundColor": "blue",
+        "horizontalAlignment": "CENTER",
+        "textFormat": {
+          "foregroundColor": "white",
+          "fontSize": 11,
+          "bold": true
+        }
+      }
+    }
+  ]
+}
+```
+
+The `columns.column.formatting` specifies a formatting rules for all rows, for a given column. Read about sub-fields in a separate [Formatting](#formatting) section.
+
+
+# Formatting (`headerFormating` and `column.formatting`)
+
+This section describes sub-fields for `headerFormatting` and `column.formatting` sub-fields. *All sub-fields are optional.*
+
+```json
+{
+  "headerFormatting | column.formatting": {
+    "backgroundColor": "blue",
+    "horizontalAlignment": "CENTER",
+    "textFormat": {
+      "foregroundColor": "white",
+      "fontSize": 11,
+      "bold": true
+    }
+  }
+}
+```
+
+
+`backgroundColor` 
+
+For `headerFormatting` it specifies a background color for a header row. For `column.formatting` it specifies a background color for all rows, for a given column, except header row. See [Colors](https://github.com/klvl/allure-revision/wiki/Colors) page to see available values of `textFormat.foregroundColor`.
+
+
+`horizontalAlignment`
+
+For `headerFormatting` it specifies the horizontal alignment for a header row. For `column.formatting` it specifies a horizontal alignment for all rows, for a given column, except header row.
+
+
+`textFormat.foregroundColor`
+
+For `headerFormatting` it specifies a font color for a header row. For `column.formatting` it specifies a font color for all rows, for a given column, except header row. See [Colors](https://github.com/klvl/allure-revision/wiki/Colors) page to see available values of `textFormat.foregroundColor`.
+
+
+`textFormat.fontSize`
+
+For `headerFormatting` it specifies the font size for a header row. For `column.formatting` it specifies a font size for all rows, for a given column, except header row.
+
+
+`textFormat.bold`
+
+For `headerFormatting` it specifies a bold font if value is `true`, for a header row. For `column.formatting` it specifies a bold font if value is `true` for all rows, for a given column, except header row.
