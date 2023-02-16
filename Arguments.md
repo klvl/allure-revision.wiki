@@ -1,12 +1,12 @@
 The CLI arguments are described on this page.
 
 
-# --report
+# --report_path
 
 Path to allure-report folder. If this argument is not specified, a script will search for it in current working directory.
 
 ```shell
-python3 main/make.py --report path/to/allure-report
+python3 main/make.py --report_path path/to/allure-report
 ```
 
 # --id
@@ -29,12 +29,12 @@ Refresh token. You will find you in the script run output, after following steps
 python3 main/make.py --token 1//079xMTmTOxNswPgXIANACGTcSNwF-O9Br9IEYQw7mKPzZJ9GT2i5e1qWvPGSTfqIdr44Is92yXZw8gEX-d2_JhIRGxNXNwBOonIw
 ```
 
-# --sheet
+# --sheet_name
 
-Sheet name. When you run a script, it creates new sheet in your spreadsheet. This argument sets a new sheet name. If `--sheet` argument is not specified, the name of new sheet will be named as current day and time in a format `MM/DD/YY | HH:MM:SS`.
+Sheet name. When you run a script, it creates new sheet in your spreadsheet. This argument sets a new sheet name. If `--sheet_name` argument is not specified, the name of new sheet will be named as current day and time in a format `MM/DD/YY | HH:MM:SS`.
 
 ```shell
-python3 main/make.py --sheet build-7
+python3 main/make.py --sheet_name build-7
 ```
 
 # --config
