@@ -37,6 +37,14 @@ Sheet name. When you run a script, it creates new sheet in your spreadsheet. Thi
 python3 main/make.py --sheet_name build-7
 ```
 
+# --sheet_index
+
+New sheet index. It specifies where to put new sheet in a document. If this value is not specified, the [newSheetIndex](https://github.com/klvl/allure-revision/wiki/Configuration#newsheetindex) value will be taken from `config.json`. If it is not present in `config.json` and is not passed as argument — the new sheet will be created at the end of all sheets in a document.
+
+```shell
+python3 main/make.py --sheet_name build-7
+```
+
 # --config_path
 
 Path to config. See a [Configurations](https://github.com/klvl/allure-revision/wiki/Configuration) page to know more about a config. If the `--config_path` argument is not specified, the script will search for it in current working directory. If the config.json is not found in current working directory, the script  will use a [default config](https://github.com/klvl/allure-revision/blob/master/main/default_config.py).
