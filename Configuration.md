@@ -168,6 +168,7 @@ Supported values:
 * "fullName" — full test name, e.g. `com.package.TestClass.myTestMethodName`
 * "message" — failure message
 * "shortMessage" — short failure message (will be displayed only the first line, before "\n")
+* "stepFailed" — step name which has failed status in a test
 * "category" — defect category
 * "status" — test case status
 
