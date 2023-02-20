@@ -54,15 +54,15 @@ Supported values: "failed", "passed", "skipped", "broken", "unknown"
 ```
 
 
-# newSheetIndex
+# sheetIndex
 
 *This field is optional*
 
-The `newSheetIndex` specifies where to put sheet in a document. If this value is not specified, the new sheet is created in the end of all sheets in a document.
+The `sheetIndex` specifies where to put sheet in a document. If this value is not specified, the new sheet is created in the end of all sheets in a document.
 
 ```json
 {
-  "newSheetIndex": 0
+  "sheetIndex": 0
 }
 ```
 
