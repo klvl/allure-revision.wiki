@@ -172,6 +172,7 @@ Supported values:
 * "category" — defect category
 * "durationMs" — test duration in milliseconds
 * "durationSec" — test duration in seconds
+* "durationMin" — test duration in minutes
 * "status" — test case status
 
 
