@@ -170,6 +170,7 @@ Supported values:
 * "shortMessage" — short failure message (will be displayed only the first line, before "\n")
 * "stepFailed" — step name which has failed status in a test
 * "category" — defect category
+* "durationMs" — test duration in milliseconds
 * "status" — test case status
 
 
