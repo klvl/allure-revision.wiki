@@ -171,6 +171,7 @@ Supported values:
 * "stepFailed" — step name which has failed status in a test
 * "category" — defect category
 * "durationMs" — test duration in milliseconds
+* "durationSec" — test duration in seconds
 * "status" — test case status
 
 
