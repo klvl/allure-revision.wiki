@@ -173,6 +173,7 @@ Supported values:
 * "durationMs" — test duration in milliseconds
 * "durationSec" — test duration in seconds
 * "durationMin" — test duration in minutes
+* "durationHrs" — test duration in hours
 * "status" — test case status
 
 
