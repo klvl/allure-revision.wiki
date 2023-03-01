@@ -7,6 +7,7 @@ See related pages:
 
 * [Arguments](https://github.com/klvl/allure-revision/wiki/Arguments)
 * [Configurations](https://github.com/klvl/allure-revision/wiki/Configuration)
+* [Report values](https://github.com/klvl/allure-revision/wiki/Report-values)
 * [Colors](https://github.com/klvl/allure-revision/wiki/Colors)
 
 
