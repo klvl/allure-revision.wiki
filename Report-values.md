@@ -2,8 +2,9 @@ This page describes the supported `reportValue` options. This options are data t
 
 | Report value   | Meaning                                                                  |
 | -------------- | ------------------------------------------------------------------------ |
-| `fullName`     | The full name test value, e.g. `com.package.TestClass.myTestMethodName`. |
+| `name`         | The test name.                                                           |
 | `package`      | The package name.                                                        |
+| `fullName`     | The full name test value, e.g. `com.package.TestClass.myTestMethodName`. |
 | `status`       | The test status name.                                                    |
 | `message`      | The assertion message and/or reason of failure.                          |
 | `shortMessage` | The assertion message before `/n` sign.                                  |
