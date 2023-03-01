@@ -164,17 +164,7 @@ The `columns.column.size` specifies a column size in a spreadsheet, in pixels.
 
 The `columns.column.reportValue` specifies the information which we want to get from allure report and display in a spreadsheet. If this value is not specified, the column will be a blank or with a [dropdown](#columnscolumndropdown) value if specified. The column cannot contain both options together (`columns.column.reportValue` and `columns.column.dropdown`).
 
-Supported values:
-* "fullName" — full test name, e.g. `com.package.TestClass.myTestMethodName`
-* "message" — failure message
-* "shortMessage" — short failure message (will be displayed only the first line, before "\n")
-* "stepFailed" — step name which has failed status in a test
-* "category" — defect category
-* "durationMs" — test duration in milliseconds
-* "durationSec" — test duration in seconds
-* "durationMin" — test duration in minutes
-* "durationHrs" — test duration in hours
-* "status" — test case status
+Check the [Report values](https://github.com/klvl/allure-revision/wiki/Report-values) page to find a supported report values.
 
 
 ```json
