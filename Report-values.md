@@ -2,9 +2,13 @@ This page describes the supported `reportValue` options. This options are data t
 
 | Report value   | Meaning                                                                  |
 | -------------- | ------------------------------------------------------------------------ |
-| `name`         | The test name.                                                           |
 | `package`      | The package name.                                                        |
+| `name`         | The test name.                                                           |
 | `fullName`     | The full name test value, e.g. `com.package.TestClass.myTestMethodName`. |
+| `epic`         | The test epic (e.g. when test is marked with Allure's `@Epic`.           |
+| `feature`      | The test feature (e.g. when test is marked with Allue's `@Feature`.    . |
+| `story`        | The test story (e.g. when test is marked with Allure's `@Story`.         |
+| `suite`        | The test suite.                                                          |
 | `status`       | The test status name.                                                    |
 | `message`      | The assertion message and/or reason of failure.                          |
 | `shortMessage` | The assertion message before `/n` sign.                                  |
