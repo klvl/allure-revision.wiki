@@ -1,0 +1,14 @@
+This page describes the supported `reportValue` options. This options are data that can be parsed in a report and uploaded to a speadsheet. The report value should be specified in [columns.column.reportValue](https://github.com/klvl/allure-revision/wiki/Configuration#columnscolumnreportvalue) of the config.json. Check te table below for information.
+
+| Report value   | Meaning                                                                  |
+| -------------- | ------------------------------------------------------------------------ |
+| `fullName`     | The full name test value, e.g. `com.package.TestClass.myTestMethodName`. |
+| `status`       | The test status name.                                                    |
+| `message`      | The assertion message and/or reason of failure.                          |
+| `shortMessage` | The assertion message before `/n` sign.                                  |
+| `stepFailed`   | The step name which failed a test.                                       |
+| `category`     | The defect category name.                                                |
+| `durationMs`   | The test duration in milliseconds.                                       |
+| `durationSec`  | The test duration in seconds.                                            |
+| `durationMin`  | The test duration in minutes.                                            |
+| `durationHrs`  | The test duration in hours.                                              |
