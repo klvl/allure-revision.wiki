@@ -14,6 +14,7 @@ This page describes the supported `reportValue` options. This options are data t
 | `shortMessage` | The assertion message before `/n` sign.                                  |
 | `stepFailed`   | The step name which failed a test.                                       |
 | `category`     | The defect category name.                                                |
+| `severity`     | The test severity (e.g. when test tis marked witht Allure's @Severity).  |
 | `durationMs`   | The test duration in milliseconds.                                       |
 | `durationSec`  | The test duration in seconds.                                            |
 | `durationMin`  | The test duration in minutes.                                            |
