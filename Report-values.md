@@ -11,7 +11,7 @@ This page describes the supported `reportValue` options. This options are data t
 | `suite`        | The test suite.                                                          |
 | `status`       | The test status name.                                                    |
 | `message`      | The assertion message and/or reason of failure.                          |
-| `shortMessage` | The assertion message before `/n` sign.                                  |
+| `shortMessage` | The assertion message before `\n` sign.                                  |
 | `stepFailed`   | The step name which failed a test.                                       |
 | `category`     | The defect category name.                                                |
 | `severity`     | The test severity (e.g. when test tis marked witht Allure's @Severity).  |
