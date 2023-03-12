@@ -16,6 +16,7 @@ This page describes the supported `reportValue` options. This options are data t
 | `category`     | The defect category name.                                                  |
 | `severity`     | The test severity (e.g. when test tis marked witht Allure's @Severity).    |
 | `retry`        | The boolean value ("TRUE/FALSE") which indicates whether test was retried. |
+| `link`         | The links which were added by Allure's @Link/@Issue/@Tms.                  |
 | `durationMs`   | The test duration in milliseconds.                                         |
 | `durationSec`  | The test duration in seconds.                                              |
 | `durationMin`  | The test duration in minutes.                                              |
