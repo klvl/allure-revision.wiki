@@ -247,6 +247,8 @@ The conditional formatting rules are unlimited. The `ifValue` is a free string v
       "formatting": {
         "backgroundColor": "blue",
         "horizontalAlignment": "CENTER",
+        "verticallAlignment": "MIDDLE",
+        "wrapStrategy": "CLIP",
         "textFormat": {
           "foregroundColor": "white",
           "fontSize": 11,
@@ -270,6 +272,8 @@ This section describes sub-fields for `headerFormatting` and `column.formatting`
   "headerFormatting | column.formatting": {
     "backgroundColor": "blue",
     "horizontalAlignment": "CENTER",
+    "verticallAlignment": "MIDDLE",
+    "wrapStrategy": "CLIP",
     "textFormat": {
       "foregroundColor": "white",
       "fontSize": 11,
@@ -287,7 +291,23 @@ For `headerFormatting` it specifies a background color for a header row. For `co
 
 **horizontalAlignment**
 
-For `headerFormatting` it specifies the horizontal alignment for a header row. For `column.formatting` it specifies a horizontal alignment for all rows, for a given column, except header row.
+AVALIABLE VALUES: `LEFT`, `CENTER`, `RIGHT`, `JUSTIFYLEFT`
+
+For `headerFormatting` it specifies the horizontal alignment for a header row. For `column.formatting` it specifies a horizontal alignment for all rows, for a given column, except header row. 
+
+
+**verticalAlignment**
+
+AVALIABLE VALUES: `TOP`, `MIDDLE`, `BOTTOM`
+
+For `headerFormatting` it specifies the vertical alignment for a header row. For `column.formatting` it specifies a vertical alignment for all rows, for a given column, except header row. 
+
+
+**wrapStrategy**
+
+AVALIABLE VALUES: `WRAP`, `OVERFLOW`, `CLIP`
+
+Specifies what to do with text, when the text does not fit a cell. For `headerFormatting` it specifies the wrap strategy for a header row. For `column.formatting` it specifies a wrap strategy for all rows, for a given column, except header row. 
 
 
 **textFormat.foregroundColor**
