@@ -19,6 +19,7 @@ This page describes the supported `reportValue` options. This options are data t
 | `retriesCount`        | The amount of test retries                                                                                         |
 | `retriesStatusChange` | The bolean value ("TRUE/FALSE") which indicates whether test status was changed after retry.                       |
 | `newFailed`           | The bolean value ("TRUE/FALSE") which indicates whether test passed in a previous test run but failed in current.  |
+| `newPassed`           | The bolean value ("TRUE/FALSE") which indicates whether test failed in a previous test run but passed in current.  |
 | `newBroken`           | The bolean value ("TRUE/FALSE") which indicates whether test passed in a previous test run but brroken in current. |
 | `link`                | The links which were added by Allure's @Link/@Issue/@Tms.                                                          |
 | `flaky`               | The boolean value ("TRUE/FALSE") which inddicatets wither test is falky.                                           |
